@@ -5,8 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=FaranA-9" alt="FaranA-9" /></a> </p>
 
-- 🔭 I'm currently working on **Saha, a social media app**
-
 - 🌱 I'm currently **Improving python skills, and web development skills**
 
 - 👯 I'm looking to collaborate on **AI Projects**
