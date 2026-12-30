@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="245" viewBox="0 0 600 245" role="img" aria-labelledby="title desc">
+<title id="title">CircuitKit illustration</title><desc id="desc">An abstract circuit schematic alongside an oscilloscope-inspired signal panel, not an application screenshot.</desc>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="#72bbae" stroke-opacity=".10" fill="none"/></pattern><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#172b32"/><stop offset="1" stop-color="#101c24"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="243" rx="12" fill="url(#bg)" stroke="#36535b" stroke-width="2"/>
+<rect x="21" y="22" width="558" height="201" rx="7" fill="url(#grid)"/>
+<g fill="none" stroke="#78c5b9" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 123H112L118 114L127 132L136 114L145 132L154 114L160 123H202V74H267"/>
+<path d="M202 123V171H236M236 153V189M249 153V189M249 171H267"/>
+<path d="M267 74L267 171M267 123H290"/>
+<circle cx="62" cy="123" r="5" fill="#13252c"/><circle cx="202" cy="123" r="4" fill="#78c5b9"/><circle cx="290" cy="123" r="4" fill="#78c5b9"/>
+<path d="M112 171H82V151M65 151H99M70 158H94M77 165H87" stroke="#62948f"/>
+</g>
+<rect x="325" y="41" width="235" height="163" rx="9" fill="#101f25" stroke="#40626a" stroke-width="1.3"/>
+<g stroke="#416162" stroke-width="1" opacity=".65"><path d="M344 122H540M442 58V187"/><path d="M344 80H540M344 101H540M344 144H540M344 165H540M369 58V187M394 58V187M418 58V187M466 58V187M491 58V187M516 58V187" stroke-dasharray="2 5"/></g>
+<path d="M344 122C354 122 363 77 380 77S407 167 424 167 451 95 468 95 491 149 506 149 524 111 540 122" stroke="#95e5d0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M344 61H361" stroke="#78c5b9" stroke-width="3" stroke-linecap="round"/>
+</svg>
