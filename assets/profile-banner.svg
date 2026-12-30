@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Faran Ahmad — Electrical Engineering at GIKI</title><desc id="desc">A dark engineering notebook-inspired banner with a teal circuit motif and signal trace.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141c25"/><stop offset="1" stop-color="#0c151a"/></linearGradient>
+ <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4fa7a0" stop-opacity=".2"/><stop offset=".55" stop-color="#8edbd0"/><stop offset="1" stop-color="#4fa7a0" stop-opacity=".32"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7dc4bc" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <clipPath id="right"><rect x="660" y="1" width="539" height="298" rx="17"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#bg)" stroke="#2a4249" stroke-width="2"/>
+<g clip-path="url(#right)">
+ <rect x="660" y="0" width="540" height="300" fill="url(#grid)"/>
+ <circle cx="990" cy="150" r="118" fill="none" stroke="#81d0c5" stroke-opacity=".08"/><circle cx="990" cy="150" r="91" fill="none" stroke="#81d0c5" stroke-opacity=".12" stroke-dasharray="3 7"/>
+ <path d="M670 67H737V111H779M670 233H745V187H779M1062 111H1102V69H1200M1062 187H1113V231H1200" stroke="#537e7f" stroke-width="1.5" fill="none" opacity=".7"/>
+ <path d="M840 9V45H892V80M1000 0V80M840 300V256H892V220M1000 300V220" stroke="#537e7f" stroke-width="1.5" fill="none" opacity=".5"/>
+ <rect x="779" y="80" width="283" height="140" rx="11" fill="#0d1b21" fill-opacity=".9" stroke="#4f938a" stroke-width="1.5"/>
+ <g fill="#8fd0c5"><circle cx="779" cy="111" r="3"/><circle cx="779" cy="187" r="3"/><circle cx="1062" cy="111" r="3"/><circle cx="1062" cy="187" r="3"/><circle cx="892" cy="80" r="3"/><circle cx="1000" cy="80" r="3"/><circle cx="892" cy="220" r="3"/><circle cx="1000" cy="220" r="3"/></g>
+ <g stroke="#43615e" stroke-width="1" opacity=".7"><path d="M801 150H1040M920 98V202"/><path d="M801 123H1040M801 177H1040" stroke-dasharray="2 7"/></g>
+ <path d="M799 150C813 150 820 130 835 130S856 177 873 177 897 114 920 114 943 187 963 187 983 128 1000 128 1020 150 1042 150" stroke="url(#trace)" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <g stroke="#8fd0c5" stroke-width="1.5" fill="#0d1b21"><circle cx="737" cy="67" r="5"/><circle cx="745" cy="233" r="5"/><circle cx="1102" cy="69" r="5"/><circle cx="1113" cy="231" r="5"/></g>
+</g>
+<rect x="46" y="47" width="25" height="3" rx="1.5" fill="#8edbd0"/>
+<text x="46" y="78" fill="#92c6bf" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15" letter-spacing="2">ELECTRICAL ENGINEERING · GIKI</text>
+<text x="42" y="154" fill="#f0f4f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="67" font-weight="650" letter-spacing="-3">Faran Ahmad</text>
+<text x="46" y="197" fill="#b5c8cb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22">Hardware, software, and things worth building.</text>
+<path d="M46 245H605" stroke="#40565b" stroke-width="1"/>
+<text x="46" y="268" fill="#a0b5b8" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" letter-spacing="1">PAKISTAN</text>
+</svg>
