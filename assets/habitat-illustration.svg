@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="245" viewBox="0 0 600 245" role="img" aria-labelledby="title desc">
+<title id="title">HABITAT illustration</title><desc id="desc">A stylized warm desktop room with a lamp, record player and window, not an application screenshot.</desc>
+<defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#222d37"/><stop offset="1" stop-color="#151e29"/></linearGradient><linearGradient id="desk" x2="0" y2="1"><stop stop-color="#90745a"/><stop offset="1" stop-color="#65503e"/></linearGradient><radialGradient id="light"><stop stop-color="#edc88a" stop-opacity=".28"/><stop offset="1" stop-color="#edc88a" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="598" height="243" rx="12" fill="url(#wall)" stroke="#48505a" stroke-width="2"/>
+<path d="M1 184L300 154L599 184V233Q599 244 588 244H12Q1 244 1 233Z" fill="#121c25"/>
+<rect x="43" y="27" width="143" height="107" rx="4" fill="#0c1b29" stroke="#697b8a" stroke-width="2"/>
+<path d="M46 114L89 78L109 96L136 64L183 112V131H46Z" fill="#324759"/>
+<path d="M114 28V134M43 82H186" stroke="#758897" stroke-width="4"/><circle cx="150" cy="48" r="10" fill="#cfdbc9" opacity=".8"/>
+<rect x="210" y="42" width="82" height="62" rx="3" fill="#273340" stroke="#a89b88" stroke-width="3"/><path d="M225 84C237 64 246 91 258 68S275 76 278 61" fill="none" stroke="#cfb88e" stroke-width="2"/>
+<circle cx="478" cy="87" r="107" fill="url(#light)"/>
+<path d="M122 158L155 143H488L527 160L485 176H159Z" fill="url(#desk)" stroke="#b69875" stroke-width="1.5"/>
+<path d="M159 176H485V188H159Z" fill="#4d3d32"/><path d="M174 188V230M474 188V230" stroke="#6e5541" stroke-width="8"/>
+<path d="M188 146L207 134H315L337 147L318 158H207Z" fill="#313c40" stroke="#a69e93" stroke-width="1.5"/>
+<ellipse cx="257" cy="146" rx="33" ry="12" fill="#10171e" stroke="#77858b" stroke-width="1.5"/><ellipse cx="257" cy="146" rx="25" ry="8.5" fill="none" stroke="#415059"/><ellipse cx="257" cy="146" rx="8" ry="3" fill="#bc8c58"/><path d="M317 141L303 143L278 149" stroke="#ded0b8" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="455" cy="154" rx="30" ry="6" fill="#483d34" stroke="#bca27b" stroke-width="1.5"/><path d="M455 153V99Q455 79 469 74" stroke="#bd9a70" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M446 76Q447 44 472 44T499 76Z" fill="#ead5a6" stroke="#f7e4b9" stroke-width="1.5"/><path d="M448 76H497" stroke="#f9dda9" stroke-width="3"/>
+<path d="M353 129H389L396 140H346Z" fill="#85978e"/><path d="M353 129V117H389V129" fill="#495e58"/>
+</svg>
